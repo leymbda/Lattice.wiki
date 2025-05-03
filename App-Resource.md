@@ -77,7 +77,7 @@ Fetch the given application. Returns the app on success.
 
 ## Update App - `PATCH /apps/{app.id}`
 
-Update properties for an app. Returns the updated app on success.
+Update properties for an app. Disabled reasons can be changed independently through add/remove disabled app reason endpoints. Returns the updated app on success.
 
 ### JSON Params
 
@@ -127,4 +127,4 @@ Adds a disabled reason to the app. Uses the integer representation of the reason
 
 ## Remove Disabled App Reason - `DELETE /apps/{app.id}/disabled-reasons/{disabledAppReason}`
 
-Removes a disabled reason from the app. uses the integer representation of the reason in the payload and adds idempotently. Returns the app's updated disabled reasons on success.
+Removes a disabled reason from the app. Uses the integer representation of the reason in the payload and adds idempotently. Returns the app's updated disabled reasons on success.
