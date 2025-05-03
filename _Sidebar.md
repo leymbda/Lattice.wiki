@@ -1,10 +1,10 @@
-### Introduction
+#### Introduction
 
 - [[Home]]
 
-***
-
-### Resources
+#### Resources
 
 - [[App|App Resource]]
 - [[Shard|Shard Resource]]
+
+<br />
